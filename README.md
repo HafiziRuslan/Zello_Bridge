@@ -95,7 +95,7 @@ uv sync
 ## Setup Service
 
 ```bash
-sudo cp zello_bridge.service /etc/systemd/system/zello_bridge.service
+sudo ln -sf $(pwd)/zello_bridge.service /etc/systemd/system
 ```
 
 The service file is configured to load environment variables from a `.env` file. Create this file at `/opt/Zello_Bridge/.env` with your configuration.
