@@ -9,9 +9,9 @@ from .zello import ZelloController
 
 log_level = os.environ.get('LOG_LEVEL', 'INFO').upper()
 log_format = os.environ.get('LOG_FORMAT', '%(asctime)s | %(levelname)s | %(name)s | %(message)s')
-log_dir = os.environ.get('LOG_DIR')
-log_max_bytes = int(os.environ.get('LOG_MAX_BYTES', 2 * 1024 * 1024))
-log_backup_count = int(os.environ.get('LOG_BACKUP_COUNT', 5))
+log_dir = os.environ.get('LOG_DIR', '/var/log/zello_bridge')
+log_max_bytes = float(os.environ.get('LOG_MAX_BYTES', 1.0) * 1024 * 1024)
+log_backup_count = int(os.environ.get('LOG_BACKUP_COUNT', 3))
 
 root_logger = logging.getLogger()
 root_logger.setLevel(logging.DEBUG)  # Root captures everything; handlers do the filtering
