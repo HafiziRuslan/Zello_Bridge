@@ -2,14 +2,14 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "version": 1,
-  "serialNumber": "urn:uuid:14064b5e-2895-4225-9516-704ae0141a5c",
+  "serialNumber": "urn:uuid:3a060529-1a06-4910-a749-deff73d458bd",
   "metadata": {
-    "timestamp": "2026-11-03T17:44:59.867302600Z",
+    "timestamp": "2026-11-29T19:18:02.515486000Z",
     "tools": [
       {
         "vendor": "Astral Software Inc.",
         "name": "uv",
-        "version": "0.13.6"
+        "version": "0.13.10"
       }
     ],
     "component": {
