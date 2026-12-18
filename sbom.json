@@ -2,21 +2,21 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "version": 1,
-  "serialNumber": "urn:uuid:3a060529-1a06-4910-a749-deff73d458bd",
+  "serialNumber": "urn:uuid:f5dd67a4-f7ff-405e-8737-486d4690edc2",
   "metadata": {
-    "timestamp": "2026-11-29T19:18:02.515486000Z",
+    "timestamp": "2026-12-18T14:58:16.844901300Z",
     "tools": [
       {
         "vendor": "Astral Software Inc.",
         "name": "uv",
-        "version": "0.13.10"
+        "version": "0.14.0"
       }
     ],
     "component": {
       "type": "library",
-      "bom-ref": "zello-bridge-1@0.0.2a4",
+      "bom-ref": "zello-bridge-1@0.0.2a5",
       "name": "zello-bridge",
-      "version": "0.0.2a4",
+      "version": "0.0.2a5",
       "properties": [
         {
           "name": "uv:package:is_project_root",
@@ -69,10 +69,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "cryptography-7@50.0.2",
+      "bom-ref": "cryptography-7@51.0.1",
       "name": "cryptography",
-      "version": "50.0.2",
-      "purl": "pkg:pypi/cryptography@50.0.2"
+      "version": "51.0.1",
+      "purl": "pkg:pypi/cryptography@51.0.1"
     },
     {
       "type": "library",
@@ -83,17 +83,17 @@
     },
     {
       "type": "library",
-      "bom-ref": "idna-9@3.20",
+      "bom-ref": "idna-9@3.22",
       "name": "idna",
-      "version": "3.20",
-      "purl": "pkg:pypi/idna@3.20"
+      "version": "3.22",
+      "purl": "pkg:pypi/idna@3.22"
     },
     {
       "type": "library",
-      "bom-ref": "multidict-10@7.2.1",
+      "bom-ref": "multidict-10@7.3.0",
       "name": "multidict",
-      "version": "7.2.1",
-      "purl": "pkg:pypi/multidict@7.2.1"
+      "version": "7.3.0",
+      "purl": "pkg:pypi/multidict@7.3.0"
     },
     {
       "type": "library",
@@ -131,20 +131,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "typing-extensions-15@4.16.0",
-      "name": "typing-extensions",
-      "version": "4.16.0",
-      "purl": "pkg:pypi/typing-extensions@4.16.0",
-      "properties": [
-        {
-          "name": "uv:package:marker",
-          "value": "python_full_version < '3.13'"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "yarl-16@1.25.1",
+      "bom-ref": "yarl-15@1.25.1",
       "name": "yarl",
       "version": "1.25.1",
       "purl": "pkg:pypi/yarl@1.25.1"
@@ -161,17 +148,15 @@
         "aiosignal-4@1.4.0",
         "attrs-5@26.1.0",
         "frozenlist-8@1.8.0",
-        "multidict-10@7.2.1",
+        "multidict-10@7.3.0",
         "propcache-11@0.5.4",
-        "typing-extensions-15@4.16.0",
-        "yarl-16@1.25.1"
+        "yarl-15@1.25.1"
       ]
     },
     {
       "ref": "aiosignal-4@1.4.0",
       "dependsOn": [
-        "frozenlist-8@1.8.0",
-        "typing-extensions-15@4.16.0"
+        "frozenlist-8@1.8.0"
       ]
     },
     {
@@ -184,7 +169,7 @@
       ]
     },
     {
-      "ref": "cryptography-7@50.0.2",
+      "ref": "cryptography-7@51.0.1",
       "dependsOn": [
         "cffi-6@2.1.1"
       ]
@@ -193,10 +178,10 @@
       "ref": "frozenlist-8@1.8.0"
     },
     {
-      "ref": "idna-9@3.20"
+      "ref": "idna-9@3.22"
     },
     {
-      "ref": "multidict-10@7.2.1"
+      "ref": "multidict-10@7.3.0"
     },
     {
       "ref": "propcache-11@0.5.4"
@@ -211,21 +196,18 @@
       "ref": "pyogg-14@0.7"
     },
     {
-      "ref": "typing-extensions-15@4.16.0"
-    },
-    {
-      "ref": "yarl-16@1.25.1",
+      "ref": "yarl-15@1.25.1",
       "dependsOn": [
-        "idna-9@3.20",
-        "multidict-10@7.2.1",
+        "idna-9@3.22",
+        "multidict-10@7.3.0",
         "propcache-11@0.5.4"
       ]
     },
     {
-      "ref": "zello-bridge-1@0.0.2a4",
+      "ref": "zello-bridge-1@0.0.2a5",
       "dependsOn": [
         "aiohttp-3@3.14.5",
-        "cryptography-7@50.0.2",
+        "cryptography-7@51.0.1",
         "pyjwt-13@2.15.1",
         "pyogg-14@0.7"
       ]
